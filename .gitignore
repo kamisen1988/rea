@@ -47,6 +47,13 @@ Thumbs.db
 # Local reference sources and analysis artifacts
 /_reference/
 
+# 本地 MCU 固件、调查证据和专用环境；跨机器克隆时也保持忽略
+/analysis/
+/firmware/
+/.firmware-env/
+/env.sh
+/环境说明.md
+
 # Generated website download
 /website/public/examples/notes-example.zip
 /website/public/deployment.json
